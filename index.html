@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAO</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-heart"></i>
+                <h1>сайт для всего</h1>
+            </div>
+            <p class="subtitle">выбери что тебе нужно</p>
+        </header>
+
+        <nav class="color-menu">
+            <button class="color-btn pink" data-color="pink">
+                <i class="fas fa-heart"></i>
+                <span>планировщик</span>
+            </button>
+            <button class="color-btn purple" data-color="purple">
+                <i class="fas fa-gem"></i>
+                <span>названия</span>
+            </button>
+            <button class="color-btn blue" data-color="blue">
+                <i class="fas fa-cloud"></i>
+                <span>викторина</span>
+            </button>
+            <button class="color-btn green" data-color="green">
+                <i class="fas fa-leaf"></i>
+                <span>калькулятор</span>
+            </button>
+            <button class="color-btn yellow" data-color="yellow">
+                <i class="fas fa-sun"></i>
+                <span>пароли</span>
+            </button>
+        </nav>
+
+        <main>
+            <div class="frame-container">
+                <div class="frame-header">
+                    <h2 id="frame-title">Добро пожаловать!</h2>
+                    <div class="frame-controls">
+                        <button id="refresh-btn" title="Обновить фрейм">
+                            <i class="fas fa-redo"></i>
+                        </button>
+                    </div>
+                </div>
+                <iframe 
+                    id="content-frame" 
+                    src="https://rybakovavika270-hash.github.io/planiirr/" 
+                    title="Контент"
+                    frameborder="0">
+                </iframe>
+                <div class="frame-footer">
+                    <p>Здесь отображается содержимое из выбранной ссылки</p>
+                </div>
+            </div>
+
+            <div class="content">
+                <div class="color-card pink">
+                    <h3><i class="fas fa-heart"></i> планировщик событий</h3>
+                    <p>Он делает невидимое — измеримым: ваши настроения, тренировки, расходы, даже разговоры. Помогает увидеть паттерны там, где раньше был только туман повседневности. Это зеркало, которое показывает не лицо, а ритмы вашей жизни.</p>
+                </div>
+                <div class="color-card purple">
+                    <h3><i class="fas fa-gem"></i> генератор имен</h3>
+                    <p>Он расширяет горизонт выбора — предлагает варианты, до которых вы сами могли не додуматься, экономя часы размышлений и переборов. Это инструмент для быстрого старта творческого процесса, когда нужно не «идеальное», а «много возможностей для вдохновения».</p>
+                </div>
+                <div class="color-card blue">
+                    <h3><i class="fas fa-cloud"></i> компьютерная викторина</h3>
+                    <p>Она превращает обучение в увлекательный челлендж, делая процесс получения знаний динамичным и соревновательным. Это инструмент для самотестирования, тренировки эрудиции и открытия пробелов в понимании тем — с мгновенной обратной связью и без давления.</p>
+                </div>
+                <div class="color-card green">
+                    <h3><i class="fas fa-leaf"></i> калькулятор</h3>
+                    <p>Он снимает когнитивную нагрузку, гарантируя точность там, где наш ум может ошибиться — в финансах, инженерии, бытовых расчётах. Это не замена мышлению, а его техническое усиление, которое экономит время, нервы и ресурсы.</p>
+                </div>
+                <div class="color-card yellow">
+                    <h3><i class="fas fa-sun"></i> генеритор паролей</h3>
+                    <p>Он автоматизирует создание надёжных паролей, исключая слабые комбинации и риск использования одинаковых ключей, тем самым становясь первым рубежом защиты ваших данных от взлома и утечек.</p>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer-links">
+               
+            </div>
+        </footer>
+    </div>
+
+    <div id="message" class="message">Выберите цвет, чтобы настроить сайт!</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
